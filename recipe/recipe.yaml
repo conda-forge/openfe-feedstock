@@ -39,7 +39,7 @@ outputs:
         - click >=8.2.0, <8.5.0  # until the deprecation warnings are addressed by https://github.com/OpenFreeEnergy/openfe/pull/2251
         - duecredit
         - exorcist ~= 0.1.0
-        - gufe ~=1.13.2
+        - gufe >=1.13.1, <1.14.0
         - kartograf ~=2.0.0
         - konnektor ~=0.5.0
         - lomap2 ~=3.3.0
