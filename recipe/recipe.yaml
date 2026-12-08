@@ -3,7 +3,7 @@ schema_version: 1
 context:
   python_min: "3.12"
   name: openfe
-  version: "1.13.0"
+  version: "1.13.1"
 
 recipe:
   name: openfe-suite
@@ -11,10 +11,10 @@ recipe:
 
 source:
   url: https://github.com/OpenFreeEnergy/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 3ca25f5ff4234226a71e61cb25d492fcfcc0964e981373c05790bf683fcf2e12
+  sha256: e3b995abe13febab3a8c66d5ddc4ca5f9e8e9314fbe9f5ea8edbac27ebc590ca
 
 build:
-  number: 1
+  number: 0
 
 outputs:
   - package:
